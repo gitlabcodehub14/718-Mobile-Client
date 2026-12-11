@@ -41,7 +41,7 @@ public class XTEAManager {
                 for (JsonElement el : array) {
                     JsonObject obj = el.getAsJsonObject();
                     int mapsquare = obj.has("mapsquare") ? obj.get("mapsquare").getAsInt() : obj.get("region").getAsInt();
-                    JsonArray keysArr = obj.getAsJsonArray("keys");
+                    JsonArray keysArr = obj.has("keys") ? obj.getAsJsonArray("keys") : obj.getAsJsonArray("key");
                     int[] keys = new int[4];
                     for (int i = 0; i < 4 && i < keysArr.size(); i++) {
                         keys[i] = keysArr.get(i).getAsInt();

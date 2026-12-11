@@ -14,6 +14,11 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
+      - name: Set up Python & Fetch OpenRS2 718 Cache
+        run: |
+          pip install requests urllib3
+          python3 cache-tools/fetch_openrs2_cache.py --download-all
+
       - name: Set up Java JDK 17
         uses: actions/setup-java@v4
         with:
@@ -24,7 +29,6 @@ jobs:
         uses: android-actions/setup-android@v4
         with:
           packages: 'platforms;android-34 build-tools;34.0.0'
-
 
       - name: Install Android Build Tools and NDK
         run: |
