@@ -16,3 +16,6 @@ node_modules/
 dist/
 **/build/
 .gradle/
+local.properties
+.gradle/
+**/build/
