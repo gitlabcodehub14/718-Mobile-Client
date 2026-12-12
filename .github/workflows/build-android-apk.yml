@@ -13,11 +13,13 @@ jobs:
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
-
-      - name: Set up Python & Fetch OpenRS2 718 Cache
+        
+      - name: Fetch OpenRS2 718 Cache
         run: |
-          pip install requests urllib3
-          python3 cache-tools/fetch_openrs2_cache.py --download-all
+          mkdir -p cache
+          curl -fL "https://archive.openrs2.org/caches/runescape/302/disk.zip" -o cache/disk.zip
+          unzip -q cache/disk.zip -d .
+          rm cache/disk.zip
 
       - name: Set up Java JDK 17
         uses: actions/setup-java@v4
