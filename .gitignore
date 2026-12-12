@@ -6,3 +6,13 @@ coverage/
 .env*
 !.env.example
 android-client/app/src/main/assets/cache/
+local.properties
+node_modules/
+dist/
+**/build/
+.gradle/
+local.properties
+node_modules/
+dist/
+**/build/
+.gradle/
