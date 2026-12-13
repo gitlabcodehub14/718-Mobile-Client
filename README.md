@@ -74,3 +74,5 @@ Welcome to the **Chronos 718 Mobile RSPS Engine** starter codebase. This project
 - **Player Login Opcode:** `16` (Standard login) / `18` (Reconnecting login)
 - **World Map Update Packets:** Opcode `33` (Dynamic region) / Opcode `67` (Rebuild normal region with 4x32-bit XTEA keys)
 - **Tick Rate:** Exactly `600ms` (standard tick frequency)
+# Android-718-Mobile git init git add README.md git commit -m first commit git branch -M main git remote add origin https://github.com/gitlabcodehub14/718-Mobile-Client.git git push -u origin main
+# Android-718-Mobile
